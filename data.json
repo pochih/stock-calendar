@@ -4466,7 +4466,7 @@
       "type": "ETF",
       "pe": "~24",
       "fwd_pe": "—",
-      "price": "$91.45",
+      "price": "$91.30",
       "div": "153.0%",
       "note": "台股市值前 50 大,台積電權重 ~57%",
       "mcap": "$62.5B",
@@ -4502,11 +4502,11 @@
         99.2,
         96.4,
         91.65,
-        91.45
+        91.3
       ],
-      "change_30d_pct": -15.83,
-      "vol_5d_avg": 118329646,
-      "vol_30d_avg": 255950955,
+      "change_30d_pct": -15.97,
+      "vol_5d_avg": 127151897,
+      "vol_30d_avg": 257421330,
       "sparkline_90d": [
         109.65,
         109.65,
@@ -4569,7 +4569,7 @@
         99.2,
         96.4,
         91.65,
-        91.45
+        91.3
       ]
     },
     {
@@ -4578,7 +4578,7 @@
       "type": "ETF",
       "pe": "~15",
       "fwd_pe": "—",
-      "price": "$46.60",
+      "price": "$46.50",
       "div": "885.0%",
       "note": "台股高股息 ETF,散戶最愛",
       "mcap": "$21.6B",
@@ -4614,11 +4614,11 @@
         48.02,
         48.99,
         48.22,
-        46.6
+        46.5
       ],
-      "change_30d_pct": -17.6,
-      "vol_5d_avg": 28675294,
-      "vol_30d_avg": 65885196,
+      "change_30d_pct": -17.77,
+      "vol_5d_avg": 32388012,
+      "vol_30d_avg": 66503983,
       "sparkline_90d": [
         54.1178,
         54.1178,
@@ -4680,7 +4680,7 @@
         48.02,
         48.99,
         48.22,
-        46.6
+        46.5
       ]
     },
     {
@@ -4804,7 +4804,7 @@
       "type": "Index",
       "pe": "—",
       "fwd_pe": "—",
-      "price": "$59,357",
+      "price": "$60,012",
       "div": "0%",
       "note": "日股大盤指數 (alpha 榜日股 benchmark)",
       "sparkline_30d": [
@@ -4837,9 +4837,9 @@
         61609.8984,
         59944.7305,
         59623.3594,
-        59357.2109
+        60012.3281
       ],
-      "change_30d_pct": -4.55,
+      "change_30d_pct": -3.5,
       "gross_margin": "—",
       "fcf_ttm": "—",
       "vol_5d_avg": 203680000,
@@ -4904,7 +4904,7 @@
         61609.8984,
         59944.7305,
         59623.3594,
-        59357.2109
+        60012.3281
       ]
     },
     {
@@ -4913,7 +4913,7 @@
       "type": "Index",
       "pe": "—",
       "fwd_pe": "—",
-      "price": "$5,257",
+      "price": "$5,328",
       "div": "0%",
       "note": "韓股大盤指數 (alpha 榜韓股 benchmark)",
       "sparkline_30d": [
@@ -4946,13 +4946,13 @@
         5518.27,
         5241.5498,
         5223.9399,
-        5256.9902
+        5328.4102
       ],
-      "change_30d_pct": -12.56,
+      "change_30d_pct": -11.38,
       "gross_margin": "—",
       "fcf_ttm": "—",
-      "vol_5d_avg": 225360,
-      "vol_30d_avg": 230640,
+      "vol_5d_avg": 245340,
+      "vol_30d_avg": 233970,
       "sparkline_90d": [
         6954.52,
         7051.6401,
@@ -5015,7 +5015,7 @@
         5518.27,
         5241.5498,
         5223.9399,
-        5256.9902
+        5328.4102
       ]
     },
     {
@@ -5253,7 +5253,7 @@
       "pe": "~24",
       "fwd_pe": "~19",
       "price": "$458.57",
-      "div": "87.0%",
+      "div": "85.0%",
       "gross_margin": "67.7%",
       "fcf_ttm": "$3.0B",
       "note": "Azure + Copilot 雙引擎",
@@ -5368,7 +5368,7 @@
       "pe": "~14",
       "fwd_pe": "~8",
       "price": "$130.87",
-      "div": "72.0%",
+      "div": "76.0%",
       "gross_margin": "74.9%",
       "fcf_ttm": "$99.2B",
       "note": "Blackwell 出貨高峰,FCF 爆發",
@@ -5598,7 +5598,7 @@
       "pe": "~21",
       "fwd_pe": "~18",
       "price": "$650.60",
-      "div": "34.0%",
+      "div": "32.0%",
       "gross_margin": "81.0%",
       "fcf_ttm": "$16.8B",
       "note": "Reality Labs 虧但廣告現金流穩",
@@ -5943,7 +5943,7 @@
       "pe": "~38",
       "fwd_pe": "~16",
       "price": "$310.22",
-      "div": "82.0%",
+      "div": "84.0%",
       "gross_margin": "75.5%",
       "fcf_ttm": "$30.6B",
       "note": "AI ASIC 第二大故事",
@@ -6055,10 +6055,10 @@
       "ticker": "TSM",
       "name": "TSMC ADR",
       "type": "Stock",
-      "pe": "~23",
+      "pe": "~22",
       "fwd_pe": "~15",
       "price": "$340.80",
-      "div": "105.0%",
+      "div": "111.0%",
       "gross_margin": "65.8%",
       "fcf_ttm": "$1042.6B",
       "note": "全球先進製程獨佔",
@@ -6403,7 +6403,7 @@
       "pe": "~12",
       "fwd_pe": "~13",
       "price": "$155.93",
-      "div": "227.0%",
+      "div": "236.0%",
       "gross_margin": "53.1%",
       "fcf_ttm": "$9.1B",
       "note": "估值便宜但成長題材弱",
@@ -6518,7 +6518,7 @@
       "pe": "~9",
       "fwd_pe": "~3",
       "price": "$678.12",
-      "div": "8.0%",
+      "div": "9.0%",
       "gross_margin": "80.7%",
       "fcf_ttm": "$29.1B",
       "note": "HBM 故事,景氣循環",
@@ -6862,11 +6862,11 @@
       "type": "Stock",
       "note": "類比 + 電源管理 IC,DrMOS 受惠 AI server",
       "price": "$274.31",
-      "pe": "~37",
+      "pe": "~36",
       "fwd_pe": "~23",
       "gross_margin": "60.2%",
       "fcf_ttm": "$4.8B",
-      "div": "215.0%",
+      "div": "222.0%",
       "sparkline_30d": [
         296.672,
         307.4096,
@@ -6976,12 +6976,12 @@
       "name": "Infineon",
       "type": "Stock",
       "note": "全球功率半導體龍頭,汽車 + 工業 + AI Server PSU (ADR)",
-      "price": "$49.40",
+      "price": "$49.49",
       "pe": "~37",
       "fwd_pe": "~12",
       "gross_margin": "40.4%",
       "fcf_ttm": "$1.0B",
-      "div": "82.0%",
+      "div": "83.0%",
       "sparkline_30d": [
         56.47,
         59.49,
@@ -7012,11 +7012,11 @@
         49.5,
         51.78,
         50.57,
-        49.4
+        49.49
       ],
-      "change_30d_pct": -12.52,
-      "vol_5d_avg": 303938,
-      "vol_30d_avg": 460333,
+      "change_30d_pct": -12.36,
+      "vol_5d_avg": 385720,
+      "vol_30d_avg": 473963,
       "mcap": "$128.8B",
       "shares": "1.30B",
       "sparkline_90d": [
@@ -7083,7 +7083,7 @@
         49.5,
         51.78,
         50.57,
-        49.4
+        49.49
       ]
     },
     {
@@ -7323,7 +7323,7 @@
       "pe": "~15",
       "fwd_pe": "~9",
       "price": "$94.80",
-      "div": "205.0%",
+      "div": "211.0%",
       "gross_margin": "64.0%",
       "fcf_ttm": "$-45.9B",
       "note": "OCI 雲端 + AI infra,Stargate 受惠股",
@@ -7667,8 +7667,8 @@
       "type": "Stock",
       "pe": "—",
       "fwd_pe": "~2",
-      "price": "₩184,800",
-      "div": "975.0%",
+      "price": "₩187,000",
+      "div": "992.0%",
       "gross_margin": "64.0%",
       "fcf_ttm": "$118200.4B",
       "note": "HBM 追趕,Foundry 虧損",
@@ -7704,11 +7704,11 @@
         201000.0,
         188800.0,
         185500.0,
-        184800.0
+        187000.0
       ],
-      "change_30d_pct": -23.64,
-      "vol_5d_avg": 15741646,
-      "vol_30d_avg": 18206791,
+      "change_30d_pct": -22.73,
+      "vol_5d_avg": 17059638,
+      "vol_30d_avg": 18426456,
       "sparkline_90d": [
         264907.5312,
         264907.5312,
@@ -7771,7 +7771,7 @@
         201000.0,
         188800.0,
         185500.0,
-        184800.0
+        187000.0
       ]
     },
     {
@@ -7780,8 +7780,8 @@
       "type": "Stock",
       "pe": "—",
       "fwd_pe": "~2",
-      "price": "₩1,238,000",
-      "div": "181.0%",
+      "price": "₩1,270,000",
+      "div": "183.0%",
       "gross_margin": "77.4%",
       "fcf_ttm": "—",
       "note": "HBM3E 領導者,NVDA 主供",
@@ -7817,11 +7817,11 @@
         1337000.0,
         1253000.0,
         1234000.0,
-        1239000.0
+        1270000.0
       ],
-      "change_30d_pct": -15.06,
-      "vol_5d_avg": 3513363,
-      "vol_30d_avg": 3946665,
+      "change_30d_pct": -12.94,
+      "vol_5d_avg": 3887846,
+      "vol_30d_avg": 4009079,
       "sparkline_90d": [
         1758944.875,
         1820748.25,
@@ -7884,17 +7884,17 @@
         1337000.0,
         1253000.0,
         1234000.0,
-        1239000.0
+        1270000.0
       ]
     },
     {
       "ticker": "2330.TW",
       "name": "台積電 TSMC",
       "type": "Stock",
-      "pe": "~23",
+      "pe": "~22",
       "fwd_pe": "~14",
-      "price": "$2,140",
-      "div": "106.0%",
+      "price": "$2,130",
+      "div": "112.0%",
       "gross_margin": "65.8%",
       "fcf_ttm": "$1042.6B",
       "note": "權重 #1 (~57%),先進製程獨佔。0050 與大盤主引擎",
@@ -7930,11 +7930,11 @@
         2315.0,
         2260.0,
         2140.0,
-        2140.0
+        2130.0
       ],
-      "change_30d_pct": -11.75,
-      "vol_5d_avg": 25703007,
-      "vol_30d_avg": 40234638,
+      "change_30d_pct": -12.16,
+      "vol_5d_avg": 29654878,
+      "vol_30d_avg": 40893283,
       "sparkline_90d": [
         2462.7505,
         2457.7651,
@@ -7997,7 +7997,7 @@
         2315.0,
         2260.0,
         2140.0,
-        2140.0
+        2130.0
       ]
     },
     {
@@ -8006,8 +8006,8 @@
       "type": "Stock",
       "pe": "~13",
       "fwd_pe": "~9",
-      "price": "$216.00",
-      "div": "322.0%",
+      "price": "$217.00",
+      "div": "335.0%",
       "gross_margin": "6.0%",
       "fcf_ttm": "$-203.7B",
       "note": "權重 #2,AI 伺服器代工 (NVDA GB200) 受惠",
@@ -8043,11 +8043,11 @@
         228.0,
         223.0,
         214.0,
-        216.0
+        217.0
       ],
-      "change_30d_pct": -14.12,
-      "vol_5d_avg": 24871300,
-      "vol_30d_avg": 44887400,
+      "change_30d_pct": -13.72,
+      "vol_5d_avg": 28377098,
+      "vol_30d_avg": 45471700,
       "sparkline_90d": [
         251.5,
         252.0,
@@ -8110,7 +8110,7 @@
         228.0,
         223.0,
         214.0,
-        216.0
+        217.0
       ]
     },
     {
@@ -8119,8 +8119,8 @@
       "type": "Stock",
       "pe": "~58",
       "fwd_pe": "~24",
-      "price": "$3,780",
-      "div": "139.0%",
+      "price": "$3,775",
+      "div": "144.0%",
       "gross_margin": "46.2%",
       "fcf_ttm": "$10.7B",
       "note": "權重 #3,手機晶片 + AI ASIC 客製化",
@@ -8156,11 +8156,11 @@
         3995.0,
         3850.0,
         3725.0,
-        3780.0
+        3775.0
       ],
-      "change_30d_pct": -10.74,
-      "vol_5d_avg": 9154582,
-      "vol_30d_avg": 12250209,
+      "change_30d_pct": -10.86,
+      "vol_5d_avg": 9721271,
+      "vol_30d_avg": 12344657,
       "sparkline_90d": [
         4710.0,
         4625.0,
@@ -8223,17 +8223,17 @@
         3995.0,
         3850.0,
         3725.0,
-        3780.0
+        3775.0
       ]
     },
     {
       "ticker": "2382.TW",
       "name": "廣達 Quanta",
       "type": "Stock",
-      "pe": "~13",
+      "pe": "~12",
       "fwd_pe": "~8",
-      "price": "$269.00",
-      "div": "578.0%",
+      "price": "$266.50",
+      "div": "595.0%",
       "gross_margin": "5.1%",
       "fcf_ttm": "$-95.0B",
       "note": "權重 #4,AI 伺服器 ODM 龍頭,Meta/Google 客戶",
@@ -8269,11 +8269,11 @@
         278.0,
         270.0,
         262.0,
-        269.0
+        266.5
       ],
-      "change_30d_pct": -18.48,
-      "vol_5d_avg": 7361707,
-      "vol_30d_avg": 14990079,
+      "change_30d_pct": -19.24,
+      "vol_5d_avg": 7945671,
+      "vol_30d_avg": 15087406,
       "sparkline_90d": [
         328.0,
         342.0,
@@ -8336,7 +8336,7 @@
         278.0,
         270.0,
         262.0,
-        269.0
+        266.5
       ]
     },
     {
@@ -8344,9 +8344,9 @@
       "name": "台達電 Delta",
       "type": "Stock",
       "pe": "~32",
-      "fwd_pe": "~17",
-      "price": "$1,050",
-      "div": "97.0%",
+      "fwd_pe": "~18",
+      "price": "$1,075",
+      "div": "107.0%",
       "gross_margin": "35.3%",
       "fcf_ttm": "$44.5B",
       "note": "權重 #5,電源管理 + AI 散熱 + 液冷",
@@ -8382,11 +8382,11 @@
         1235.0,
         1200.0,
         1080.0,
-        1050.0
+        1075.0
       ],
-      "change_30d_pct": -32.26,
-      "vol_5d_avg": 17215418,
-      "vol_30d_avg": 18977003,
+      "change_30d_pct": -30.65,
+      "vol_5d_avg": 18159578,
+      "vol_30d_avg": 19134363,
       "sparkline_90d": [
         1805.0,
         1795.0,
@@ -8449,7 +8449,7 @@
         1235.0,
         1200.0,
         1080.0,
-        1050.0
+        1075.0
       ]
     },
     {
@@ -8458,8 +8458,8 @@
       "type": "Stock",
       "pe": "~15",
       "fwd_pe": "~14",
-      "price": "$61.40",
-      "div": "393.0%",
+      "price": "$61.70",
+      "div": "407.0%",
       "gross_margin": "68.1%",
       "fcf_ttm": "$6501.8B",
       "note": "權重 #6,金融類 No.1",
@@ -8495,11 +8495,11 @@
         65.2,
         63.6,
         61.5,
-        61.4
+        61.7
       ],
-      "change_30d_pct": -17.25,
-      "vol_5d_avg": 50449506,
-      "vol_30d_avg": 56279198,
+      "change_30d_pct": -16.85,
+      "vol_5d_avg": 54771912,
+      "vol_30d_avg": 56999599,
       "sparkline_90d": [
         68.2,
         66.6,
@@ -8562,17 +8562,17 @@
         65.2,
         63.6,
         61.5,
-        61.4
+        61.7
       ]
     },
     {
       "ticker": "2412.TW",
       "name": "中華電信",
       "type": "Stock",
-      "pe": "~31",
+      "pe": "~30",
       "fwd_pe": "~30",
-      "price": "$166.00",
-      "div": "323.0%",
+      "price": "$164.50",
+      "div": "313.0%",
       "gross_margin": "36.8%",
       "fcf_ttm": "$48.3B",
       "note": "權重 #7,定存替代,股價最穩",
@@ -8608,11 +8608,11 @@
         159.5,
         161.0,
         166.0,
-        166.0
+        164.5
       ],
-      "change_30d_pct": 6.07,
-      "vol_5d_avg": 16782533,
-      "vol_30d_avg": 24590474,
+      "change_30d_pct": 5.11,
+      "vol_5d_avg": 18916668,
+      "vol_30d_avg": 24946164,
       "sparkline_90d": [
         139.0,
         139.5,
@@ -8675,7 +8675,7 @@
         159.5,
         161.0,
         166.0,
-        166.0
+        164.5
       ]
     },
     {
@@ -8685,7 +8685,7 @@
       "pe": "~16",
       "fwd_pe": "~12",
       "price": "$125.50",
-      "div": "326.0%",
+      "div": "339.0%",
       "gross_margin": "39.9%",
       "fcf_ttm": "$1270.7B",
       "note": "權重 #8,壽險為主",
@@ -8724,8 +8724,8 @@
         125.5
       ],
       "change_30d_pct": -22.05,
-      "vol_5d_avg": 17068237,
-      "vol_30d_avg": 23998387,
+      "vol_5d_avg": 19391267,
+      "vol_30d_avg": 24385559,
       "sparkline_90d": [
         149.0,
         147.0,
@@ -8797,8 +8797,8 @@
       "type": "Stock",
       "pe": "~33",
       "fwd_pe": "~16",
-      "price": "$537.00",
-      "div": "114.0%",
+      "price": "$538.00",
+      "div": "121.0%",
       "gross_margin": "20.8%",
       "fcf_ttm": "$-166.9B",
       "note": "權重 #9,封測龍頭,CoWoS 受惠股",
@@ -8834,11 +8834,11 @@
         588.0,
         579.0,
         542.0,
-        537.0
+        538.0
       ],
-      "change_30d_pct": -22.73,
-      "vol_5d_avg": 16865965,
-      "vol_30d_avg": 25259148,
+      "change_30d_pct": -22.59,
+      "vol_5d_avg": 18163534,
+      "vol_30d_avg": 25475410,
       "sparkline_90d": [
         618.0,
         640.0,
@@ -8901,7 +8901,7 @@
         588.0,
         579.0,
         542.0,
-        537.0
+        538.0
       ]
     },
     {
@@ -8910,8 +8910,8 @@
       "type": "Stock",
       "pe": "~13",
       "fwd_pe": "~12",
-      "price": "$88.60",
-      "div": "285.0%",
+      "price": "$88.90",
+      "div": "299.0%",
       "gross_margin": "31.7%",
       "fcf_ttm": "$45.0B",
       "note": "權重 #10,成熟製程 (28nm/14nm)",
@@ -8947,11 +8947,11 @@
         94.7,
         91.5,
         87.1,
-        88.6
+        88.9
       ],
-      "change_30d_pct": -30.78,
-      "vol_5d_avg": 84908781,
-      "vol_30d_avg": 148791266,
+      "change_30d_pct": -30.55,
+      "vol_5d_avg": 89838826,
+      "vol_30d_avg": 149612940,
       "sparkline_90d": [
         137.0,
         141.5,
@@ -9014,14 +9014,14 @@
         94.7,
         91.5,
         87.1,
-        88.6
+        88.9
       ]
     },
     {
       "ticker": "CRWD",
       "name": "CrowdStrike",
       "type": "Stock",
-      "pe": "~2232",
+      "pe": "~2046",
       "fwd_pe": "~148",
       "price": "$245.47",
       "div": "0%",
@@ -9829,7 +9829,7 @@
       "pe": "~14",
       "fwd_pe": "~10",
       "price": "$334.14",
-      "div": "71.0%",
+      "div": "75.0%",
       "gross_margin": "20.1%",
       "fcf_ttm": "$-462M",
       "note": "ODM/OEM 美系龍頭,AI server (ISG) 占營收 ~40%,Tier-1 客戶含 xAI/Meta",
@@ -9944,7 +9944,7 @@
       "pe": "~14",
       "fwd_pe": "~7",
       "price": "$43.97",
-      "div": "147.0%",
+      "div": "155.0%",
       "gross_margin": "38.0%",
       "fcf_ttm": "$4.3B",
       "note": "企業 server + Juniper 整合後資料中心方案,AI server 落後 DELL",
@@ -10173,8 +10173,8 @@
       "type": "Stock",
       "pe": "~11",
       "fwd_pe": "~6",
-      "price": "$159.50",
-      "div": "335.0%",
+      "price": "$159.00",
+      "div": "350.0%",
       "gross_margin": "5.6%",
       "fcf_ttm": "$-173.0B",
       "note": "AI server 純度高,GB200/Blackwell ODM 主力。子公司緯穎 (6669) 為 Hyperscale 王",
@@ -10210,11 +10210,11 @@
         167.0,
         164.0,
         157.0,
-        159.5
+        159.0
       ],
-      "change_30d_pct": -17.99,
-      "vol_5d_avg": 18457360,
-      "vol_30d_avg": 28204729,
+      "change_30d_pct": -18.25,
+      "vol_5d_avg": 19624728,
+      "vol_30d_avg": 28399291,
       "sparkline_90d": [
         186.5,
         189.0,
@@ -10277,17 +10277,17 @@
         167.0,
         164.0,
         157.0,
-        159.5
+        159.0
       ]
     },
     {
       "ticker": "6669.TW",
       "name": "緯穎 Wiwynn",
       "type": "Stock",
-      "pe": "~14",
+      "pe": "~13",
       "fwd_pe": "~8",
-      "price": "$1,490",
-      "div": "312.0%",
+      "price": "$1,505",
+      "div": "336.0%",
       "gross_margin": "8.3%",
       "fcf_ttm": "$-88.8B",
       "note": "Hyperscale ODM 龍頭 (Meta/Microsoft/AWS),AI server 純度最高的台廠",
@@ -10323,11 +10323,11 @@
         1640.0,
         1550.0,
         1440.0,
-        1490.0
+        1505.0
       ],
-      "change_30d_pct": -23.59,
-      "vol_5d_avg": 4378592,
-      "vol_30d_avg": 4306784,
+      "change_30d_pct": -22.82,
+      "vol_5d_avg": 4669844,
+      "vol_30d_avg": 4355326,
       "split_suspect": true,
       "sparkline_90d": [
         2340.0,
@@ -10391,7 +10391,7 @@
         1640.0,
         1550.0,
         1440.0,
-        1490.0
+        1505.0
       ]
     },
     {
@@ -10400,8 +10400,8 @@
       "type": "Stock",
       "pe": "~8",
       "fwd_pe": "~6",
-      "price": "$247.00",
-      "div": "464.0%",
+      "price": "$248.00",
+      "div": "500.0%",
       "gross_margin": "11.6%",
       "fcf_ttm": "$-89.9B",
       "note": "GPU 板卡 + AI server (B100/H200),CSP 與 Tier-2 客戶平衡",
@@ -10437,11 +10437,11 @@
         270.5,
         258.5,
         240.0,
-        247.0
+        248.0
       ],
-      "change_30d_pct": -31.86,
-      "vol_5d_avg": 5865279,
-      "vol_30d_avg": 7634642,
+      "change_30d_pct": -31.59,
+      "vol_5d_avg": 6246560,
+      "vol_30d_avg": 7698189,
       "sparkline_90d": [
         357.0,
         349.5,
@@ -10504,7 +10504,7 @@
         270.5,
         258.5,
         240.0,
-        247.0
+        248.0
       ]
     },
     {
@@ -10513,8 +10513,8 @@
       "type": "Stock",
       "pe": "~14",
       "fwd_pe": "~10",
-      "price": "$41.50",
-      "div": "478.0%",
+      "price": "$41.10",
+      "div": "507.0%",
       "gross_margin": "4.6%",
       "fcf_ttm": "$-30.7B",
       "note": "Server ODM 第三大,NVDA HGX/MGX 出貨;NB ODM (HP/Lenovo) 為傳統業務",
@@ -10550,11 +10550,11 @@
         43.0,
         41.85,
         39.45,
-        41.5
+        41.1
       ],
-      "change_30d_pct": -34.95,
-      "vol_5d_avg": 13131698,
-      "vol_30d_avg": 21089740,
+      "change_30d_pct": -35.58,
+      "vol_5d_avg": 14420314,
+      "vol_30d_avg": 21304510,
       "sparkline_90d": [
         64.0,
         64.3,
@@ -10617,7 +10617,7 @@
         43.0,
         41.85,
         39.45,
-        41.5
+        41.1
       ]
     },
     {
@@ -10626,8 +10626,8 @@
       "type": "Stock",
       "pe": "~15",
       "fwd_pe": "~10",
-      "price": "$83.90",
-      "div": "476.0%",
+      "price": "$84.30",
+      "div": "494.0%",
       "gross_margin": "4.4%",
       "fcf_ttm": "$-143.5B",
       "note": "iPhone 二供 (僅次鴻海),AI server 切入中,汽車電子佈局",
@@ -10663,11 +10663,11 @@
         86.6,
         84.2,
         81.2,
-        83.9
+        84.3
       ],
-      "change_30d_pct": -22.31,
-      "vol_5d_avg": 4154020,
-      "vol_30d_avg": 9951672,
+      "change_30d_pct": -21.94,
+      "vol_5d_avg": 4817856,
+      "vol_30d_avg": 10062311,
       "sparkline_90d": [
         91.7,
         91.1,
@@ -10730,7 +10730,7 @@
         86.6,
         84.2,
         81.2,
-        83.9
+        84.3
       ]
     },
     {
@@ -10739,8 +10739,8 @@
       "type": "Stock",
       "pe": "~29",
       "fwd_pe": "~16",
-      "price": "$2,610",
-      "div": "63.0%",
+      "price": "$2,615",
+      "div": "70.0%",
       "gross_margin": "30.8%",
       "fcf_ttm": "$32.3B",
       "note": "AI 液冷 + 散熱模組龍頭,GB200/300 受惠最大;非 ODM 但與 ODM 鏈深度綁定",
@@ -10776,11 +10776,11 @@
         3045.0,
         2855.0,
         2570.0,
-        2610.0
+        2615.0
       ],
-      "change_30d_pct": -18.82,
-      "vol_5d_avg": 2896701,
-      "vol_30d_avg": 3542861,
+      "change_30d_pct": -18.66,
+      "vol_5d_avg": 3159010,
+      "vol_30d_avg": 3586579,
       "sparkline_90d": [
         3285.0,
         3380.0,
@@ -10843,7 +10843,7 @@
         3045.0,
         2855.0,
         2570.0,
-        2610.0
+        2615.0
       ]
     },
     {
@@ -11889,7 +11889,7 @@
       "pe": "~48",
       "fwd_pe": "~16",
       "price": "$7.75",
-      "div": "170.0%",
+      "div": "174.0%",
       "gross_margin": "45.4%",
       "fcf_ttm": "$1.3B",
       "note": "5G 網通設備,2025/11 NVDA 投資 $1B 切入 AI-RAN;成長有限但題材改善",
@@ -12119,7 +12119,7 @@
       "pe": "~25",
       "fwd_pe": "~13",
       "price": "$312.06",
-      "div": "66.0%",
+      "div": "68.0%",
       "gross_margin": "50.0%",
       "fcf_ttm": "$2.5B",
       "note": "綜合半導體設備龍頭 (沉積 + CMP + 檢測 + 封裝);客戶分散、現金流穩定,中國占比偏高",
@@ -12234,7 +12234,7 @@
       "pe": "~28",
       "fwd_pe": "~16",
       "price": "$190.42",
-      "div": "67.0%",
+      "div": "69.0%",
       "gross_margin": "51.1%",
       "fcf_ttm": "$4.5B",
       "note": "蝕刻 + 沉積龍頭,HBM 擴產直接受惠股 (3D NAND / DRAM 設備);AI 設備鏈彈性最大",
@@ -12279,13 +12279,13 @@
         319.5701,
         315.0022,
         297.2195,
-        297.429,
+        297.4289,
         272.7645,
         270.1515,
         268.5158,
         268.5956,
         287.3457,
-        301.4782,
+        301.4781,
         310.1351,
         306.7905,
         306.6707,
@@ -12349,7 +12349,7 @@
       "pe": "~31",
       "fwd_pe": "~20",
       "price": "$140.18",
-      "div": "63.0%",
+      "div": "66.0%",
       "gross_margin": "61.5%",
       "fcf_ttm": "$2.8B",
       "note": "晶圓量測 + 缺陷檢測寡占,先進製程節點越微縮越受惠;設備毛利率最高",
@@ -12464,7 +12464,7 @@
       "pe": "~25",
       "fwd_pe": "~18",
       "price": "$221.81",
-      "div": "22.0%",
+      "div": "23.0%",
       "gross_margin": "59.3%",
       "fcf_ttm": "$601M",
       "note": "ATE 半導體測試設備 (SoC + HBM 系統測試),NVDA / AMD 鏈受惠",
@@ -12691,10 +12691,10 @@
       "ticker": "IRDM",
       "name": "Iridium Communications",
       "type": "Stock",
-      "pe": "~30",
+      "pe": "~29",
       "fwd_pe": "~31",
       "price": "$45.33",
-      "div": "131.0%",
+      "div": "132.0%",
       "gross_margin": "71.5%",
       "fcf_ttm": "$218M",
       "note": "全球 LEO 衛星電信龍頭 (66 顆營運中),IoT + 軍用通訊;Starlink 主要競爭對手",
@@ -13151,10 +13151,10 @@
       "ticker": "6285.TW",
       "name": "啟碁 Wistron NeWeb",
       "type": "Stock",
-      "pe": "~18",
+      "pe": "~17",
       "fwd_pe": "~13",
-      "price": "$200.50",
-      "div": "208.0%",
+      "price": "$202.00",
+      "div": "217.0%",
       "gross_margin": "13.1%",
       "fcf_ttm": "$-18.7B",
       "note": "緯創旗下,Starlink 用戶終端 (UT) ODM 主供;LEO 純度最高台廠",
@@ -13190,11 +13190,11 @@
         220.5,
         207.0,
         198.0,
-        200.5
+        202.0
       ],
-      "change_30d_pct": -15.22,
-      "vol_5d_avg": 17115817,
-      "vol_30d_avg": 14864347,
+      "change_30d_pct": -14.59,
+      "vol_5d_avg": 18104993,
+      "vol_30d_avg": 15029210,
       "sparkline_90d": [
         236.0,
         233.5,
@@ -13257,7 +13257,7 @@
         220.5,
         207.0,
         198.0,
-        200.5
+        202.0
       ]
     },
     {
@@ -13278,10 +13278,10 @@
       "ticker": "2327.TW",
       "name": "國巨 Yageo",
       "type": "Stock",
-      "pe": "~21",
+      "pe": "~22",
       "fwd_pe": "~11",
-      "price": "$368.00",
-      "div": "156.0%",
+      "price": "$358.00",
+      "div": "166.0%",
       "gross_margin": "38.9%",
       "fcf_ttm": "$17.2B",
       "note": "全球被動元件第三大 (MLCC + 電阻),併購 Murata 部分產線後規模再擴張;AI server 用 MLCC 滲透中",
@@ -13317,11 +13317,11 @@
         399.5,
         384.0,
         360.5,
-        368.0
+        358.0
       ],
-      "change_30d_pct": -32.72,
-      "vol_5d_avg": 36515117,
-      "vol_30d_avg": 42813229,
+      "change_30d_pct": -34.55,
+      "vol_5d_avg": 39485223,
+      "vol_30d_avg": 43308247,
       "sparkline_90d": [
         567.0,
         565.0,
@@ -13384,17 +13384,17 @@
         399.5,
         384.0,
         360.5,
-        368.0
+        358.0
       ]
     },
     {
       "ticker": "2492.TW",
       "name": "華新科 Walsin",
       "type": "Stock",
-      "pe": "~21",
-      "fwd_pe": "~14",
-      "price": "$237.00",
-      "div": "96.0%",
+      "pe": "~20",
+      "fwd_pe": "~13",
+      "price": "$231.00",
+      "div": "107.0%",
       "gross_margin": "21.9%",
       "fcf_ttm": "$2.7B",
       "note": "MLCC 第二大台廠,AI server / EV 高容值產品比重提升",
@@ -13430,11 +13430,11 @@
         270.5,
         261.0,
         235.0,
-        237.0
+        231.0
       ],
-      "change_30d_pct": -40.45,
-      "vol_5d_avg": 20425669,
-      "vol_30d_avg": 23299005,
+      "change_30d_pct": -41.96,
+      "vol_5d_avg": 22237717,
+      "vol_30d_avg": 23601014,
       "sparkline_90d": [
         318.5,
         319.5,
@@ -13497,17 +13497,17 @@
         270.5,
         261.0,
         235.0,
-        237.0
+        231.0
       ]
     },
     {
       "ticker": "6981.T",
       "name": "Murata 村田製作所",
       "type": "Stock",
-      "pe": "~34",
+      "pe": "~35",
       "fwd_pe": "~23",
-      "price": "$5,381",
-      "div": "125.0%",
+      "price": "$5,489",
+      "div": "128.0%",
       "gross_margin": "44.2%",
       "fcf_ttm": "$115.5B",
       "note": "全球 MLCC 龍頭 (市占 ~40%),高階品 AI server / EV 不可替代;iPhone 主供",
@@ -13543,11 +13543,11 @@
         5912.0,
         5618.0,
         5453.0,
-        5381.0
+        5489.0
       ],
-      "change_30d_pct": -13.22,
-      "vol_5d_avg": 20989700,
-      "vol_30d_avg": 25598636,
+      "change_30d_pct": -11.48,
+      "vol_5d_avg": 22704960,
+      "vol_30d_avg": 25884513,
       "sparkline_90d": [
         6992.2896,
         7096.8306,
@@ -13608,7 +13608,7 @@
         5912.0,
         5618.0,
         5453.0,
-        5381.0
+        5489.0
       ]
     },
     {
@@ -13617,8 +13617,8 @@
       "type": "Stock",
       "pe": "~12",
       "fwd_pe": "~23",
-      "price": "$2,438",
-      "div": "182.0%",
+      "price": "$2,466",
+      "div": "187.0%",
       "gross_margin": "30.8%",
       "fcf_ttm": "$-46.7B",
       "note": "MLCC + 高頻電感 + 二次電池;iPhone 電池主供 (ATL 母公司)",
@@ -13654,11 +13654,11 @@
         2631.0,
         2468.5,
         2409.5,
-        2438.5
+        2465.5
       ],
-      "change_30d_pct": -5.69,
-      "vol_5d_avg": 10674380,
-      "vol_30d_avg": 13011100,
+      "change_30d_pct": -4.64,
+      "vol_5d_avg": 11919140,
+      "vol_30d_avg": 13218560,
       "sparkline_90d": [
         2751.5229,
         2788.7056,
@@ -13719,17 +13719,17 @@
         2631.0,
         2468.5,
         2409.5,
-        2438.5
+        2465.5
       ]
     },
     {
       "ticker": "6976.T",
       "name": "Taiyo Yuden 太陽誘電",
       "type": "Stock",
-      "pe": "~57",
-      "fwd_pe": "~40",
-      "price": "$7,467",
-      "div": "120.0%",
+      "pe": "~59",
+      "fwd_pe": "~41",
+      "price": "$7,622",
+      "div": "122.0%",
       "gross_margin": "24.7%",
       "fcf_ttm": "$18.6B",
       "note": "MLCC 第三大廠 (僅次村田/SEMCO),車用 + 高頻產品利基",
@@ -13765,11 +13765,11 @@
         8073.0,
         7506.0,
         7375.0,
-        7467.0
+        7622.0
       ],
-      "change_30d_pct": -12.89,
-      "vol_5d_avg": 21074680,
-      "vol_30d_avg": 25551020,
+      "change_30d_pct": -11.08,
+      "vol_5d_avg": 22787740,
+      "vol_30d_avg": 25836530,
       "sparkline_90d": [
         9001.2324,
         8927.5986,
@@ -13830,7 +13830,7 @@
         8073.0,
         7506.0,
         7375.0,
-        7467.0
+        7622.0
       ]
     },
     {
@@ -13838,8 +13838,8 @@
       "name": "Samsung Electro-Mechanics (SEMCO)",
       "type": "Stock",
       "pe": "—",
-      "fwd_pe": "~191",
-      "price": "₩184,900",
+      "fwd_pe": "~194",
+      "price": "₩188,000",
       "div": "14.0%",
       "gross_margin": "10.2%",
       "fcf_ttm": "$-584.2B",
@@ -13876,11 +13876,11 @@
         190000.0,
         178500.0,
         172500.0,
-        184900.0
+        188000.0
       ],
-      "change_30d_pct": 9.47,
-      "vol_5d_avg": 267735,
-      "vol_30d_avg": 305474,
+      "change_30d_pct": 11.31,
+      "vol_5d_avg": 302150,
+      "vol_30d_avg": 311210,
       "sparkline_90d": [
         180600.0,
         192100.0,
@@ -13943,7 +13943,7 @@
         190000.0,
         178500.0,
         172500.0,
-        184900.0
+        188000.0
       ]
     },
     {
@@ -13952,8 +13952,8 @@
       "type": "Stock",
       "pe": "~14",
       "fwd_pe": "~11",
-      "price": "$671.00",
-      "div": "274.0%",
+      "price": "$669.00",
+      "div": "290.0%",
       "gross_margin": "36.4%",
       "fcf_ttm": "$3.4B",
       "note": "AI server 連接器/銅纜 + 摺疊機軸承,GB200/300 連接料受惠",
@@ -13989,11 +13989,11 @@
         726.0,
         697.0,
         658.0,
-        671.0
+        669.0
       ],
-      "change_30d_pct": -27.62,
-      "vol_5d_avg": 305745,
-      "vol_30d_avg": 397761,
+      "change_30d_pct": -27.83,
+      "vol_5d_avg": 344842,
+      "vol_30d_avg": 404277,
       "sparkline_90d": [
         1065.0,
         1065.0,
@@ -14056,17 +14056,17 @@
         726.0,
         697.0,
         658.0,
-        671.0
+        669.0
       ]
     },
     {
       "ticker": "3037.TW",
       "name": "欣興 Unimicron",
       "type": "Stock",
-      "pe": "~38",
+      "pe": "~34",
       "fwd_pe": "~16",
-      "price": "$683.00",
-      "div": "25.0%",
+      "price": "$677.00",
+      "div": "28.0%",
       "gross_margin": "22.7%",
       "fcf_ttm": "$6.0B",
       "note": "ABF 載板全球前三 (Ibiden / SEMCO / 欣興),NVDA/AMD GPU 載板主供",
@@ -14102,11 +14102,11 @@
         826.0,
         788.0,
         710.0,
-        683.0
+        677.0
       ],
-      "change_30d_pct": -37.91,
-      "vol_5d_avg": 33070750,
-      "vol_30d_avg": 28463545,
+      "change_30d_pct": -38.45,
+      "vol_5d_avg": 35192401,
+      "vol_30d_avg": 28817153,
       "sparkline_90d": [
         954.0,
         993.0,
@@ -14169,17 +14169,17 @@
         826.0,
         788.0,
         710.0,
-        683.0
+        677.0
       ]
     },
     {
       "ticker": "8046.TW",
       "name": "南電 Nan Ya PCB",
       "type": "Stock",
-      "pe": "~60",
-      "fwd_pe": "~13",
-      "price": "$671.00",
-      "div": "27.0%",
+      "pe": "~53",
+      "fwd_pe": "~12",
+      "price": "$663.00",
+      "div": "30.0%",
       "gross_margin": "21.7%",
       "fcf_ttm": "$5.4B",
       "note": "ABF 載板高階產品 (Intel/NVDA),2024 衝擊後 2025-26 訂單回溫",
@@ -14215,11 +14215,11 @@
         787.0,
         750.0,
         675.0,
-        671.0
+        663.0
       ],
-      "change_30d_pct": -48.38,
-      "vol_5d_avg": 13988077,
-      "vol_30d_avg": 13209791,
+      "change_30d_pct": -49.0,
+      "vol_5d_avg": 14914788,
+      "vol_30d_avg": 13364242,
       "sparkline_90d": [
         1025.0,
         1110.0,
@@ -14282,17 +14282,17 @@
         787.0,
         750.0,
         675.0,
-        671.0
+        663.0
       ]
     },
     {
       "ticker": "3189.TW",
       "name": "景碩 Kinsus",
       "type": "Stock",
-      "pe": "~52",
+      "pe": "~57",
       "fwd_pe": "~15",
-      "price": "$506.00",
-      "div": "26.0%",
+      "price": "$500.00",
+      "div": "29.0%",
       "gross_margin": "26.4%",
       "fcf_ttm": "$2.1B",
       "note": "ABF 第三大台廠,iPhone SiP + 高階 IC 載板",
@@ -14328,11 +14328,11 @@
         620.0,
         577.0,
         520.0,
-        506.0
+        500.0
       ],
-      "change_30d_pct": -51.11,
-      "vol_5d_avg": 22695011,
-      "vol_30d_avg": 22904014,
+      "change_30d_pct": -51.69,
+      "vol_5d_avg": 24081011,
+      "vol_30d_avg": 23135015,
       "sparkline_90d": [
         800.0,
         812.0,
@@ -14395,17 +14395,17 @@
         620.0,
         577.0,
         520.0,
-        506.0
+        500.0
       ]
     },
     {
       "ticker": "5347.TWO",
       "name": "世界先進 Vanguard Int'l",
       "type": "Stock",
-      "pe": "~24",
+      "pe": "~22",
       "fwd_pe": "~16",
-      "price": "$118.00",
-      "div": "362.0%",
+      "price": "$117.50",
+      "div": "386.0%",
       "gross_margin": "30.9%",
       "fcf_ttm": "$-70.0B",
       "note": "8 吋成熟製程,PMIC / DDIC 為主;與 NXP 合資新加坡 12 吋廠 (VSMC)",
@@ -14441,11 +14441,11 @@
         127.0,
         123.5,
         116.0,
-        118.0
+        117.5
       ],
-      "change_30d_pct": -29.55,
-      "vol_5d_avg": 9482162,
-      "vol_30d_avg": 14782118,
+      "change_30d_pct": -29.85,
+      "vol_5d_avg": 9979800,
+      "vol_30d_avg": 14865058,
       "sparkline_90d": [
         152.0,
         157.0,
@@ -14508,17 +14508,17 @@
         127.0,
         123.5,
         116.0,
-        118.0
+        117.5
       ]
     },
     {
       "ticker": "3661.TW",
       "name": "世芯-KY Alchip",
       "type": "Stock",
-      "pe": "~47",
+      "pe": "~46",
       "fwd_pe": "~20",
-      "price": "$4,105",
-      "div": "77.0%",
+      "price": "$4,150",
+      "div": "80.0%",
       "gross_margin": "26.9%",
       "fcf_ttm": "$-21.0B",
       "note": "AI ASIC 設計服務,AWS Trainium 2/3 主要設計夥伴,純度極高",
@@ -14554,11 +14554,11 @@
         4200.0,
         4220.0,
         4085.0,
-        4105.0
+        4150.0
       ],
-      "change_30d_pct": 8.03,
-      "vol_5d_avg": 4068192,
-      "vol_30d_avg": 3238600,
+      "change_30d_pct": 9.21,
+      "vol_5d_avg": 4286142,
+      "vol_30d_avg": 3274925,
       "sparkline_90d": [
         4030.0,
         3905.0,
@@ -14621,7 +14621,7 @@
         4200.0,
         4220.0,
         4085.0,
-        4105.0
+        4150.0
       ]
     },
     {
@@ -15701,14 +15701,14 @@
     {
       "title": "Will there be no change in Fed interest rates after the December 2026 meeting?",
       "prob": "Yes 1%, No 99%",
-      "vol": "$2.2M",
+      "vol": "$2.5M",
       "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635",
       "tag": "Fed"
     },
     {
       "title": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
       "prob": "Yes 0%, No 100%",
-      "vol": "$1.9M",
+      "vol": "$2.1M",
       "url": "https://polymarket.com/event/will-the-fed-decrease-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808634",
       "tag": "Fed"
     },
@@ -15722,7 +15722,7 @@
     {
       "title": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
       "prob": "Yes 1%, No 99%",
-      "vol": "$1.5M",
+      "vol": "$1.6M",
       "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808637",
       "tag": "Fed"
     },
@@ -15734,74 +15734,74 @@
       "tag": "Fed"
     },
     {
-      "title": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-      "prob": "Yes 43%, No 57%",
-      "vol": "$506K",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
-      "tag": "Crypto"
-    },
-    {
-      "title": "Russia military action against an EU country by December 31, 2026?",
-      "prob": "Yes 7%, No 93%",
-      "vol": "$466K",
-      "url": "https://polymarket.com/event/russia-military-action-against-eu-country-by-december-31-2026",
-      "tag": "AI"
-    },
-    {
       "title": "Will Satoshi move any Bitcoin in 2026?",
       "prob": "Yes 3%, No 97%",
-      "vol": "$458K",
+      "vol": "$483K",
       "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
       "tag": "Crypto"
     },
     {
+      "title": "Russia military action against an EU country by December 31, 2026?",
+      "prob": "Yes 9%, No 91%",
+      "vol": "$391K",
+      "url": "https://polymarket.com/event/russia-military-action-against-eu-country-by-december-31-2026",
+      "tag": "AI"
+    },
+    {
       "title": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-      "prob": "Yes 20%, No 80%",
-      "vol": "$335K",
+      "prob": "Yes 19%, No 81%",
+      "vol": "$371K",
       "url": "https://polymarket.com/event/will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
       "tag": "Crypto"
     },
     {
-      "title": "Another Fed rate hike in 2026?",
-      "prob": "Yes 98%, No 2%",
-      "vol": "$277K",
-      "url": "https://polymarket.com/event/another-fed-rate-hike-in-2026",
-      "tag": "Fed"
-    },
-    {
       "title": "Jensen Huang announced resignation or removal again by December 31, 2026?",
-      "prob": "Yes 10%, No 90%",
-      "vol": "$236K",
+      "prob": "Yes 11%, No 89%",
+      "vol": "$260K",
       "url": "https://polymarket.com/event/jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
       "tag": "AI"
     },
     {
+      "title": "Another Fed rate hike in 2026?",
+      "prob": "Yes 98%, No 2%",
+      "vol": "$260K",
+      "url": "https://polymarket.com/event/another-fed-rate-hike-in-2026",
+      "tag": "Fed"
+    },
+    {
+      "title": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+      "prob": "Yes 38%, No 62%",
+      "vol": "$194K",
+      "url": "https://polymarket.com/event/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
+      "tag": "Crypto"
+    },
+    {
       "title": "Will David Lisnard win the 2027 French presidential election?",
-      "prob": "Yes 36%, No 64%",
-      "vol": "$165K",
+      "prob": "Yes 37%, No 63%",
+      "vol": "$183K",
       "url": "https://polymarket.com/event/will-david-lisnard-win-the-2027-french-presidential-election",
       "tag": "Politics"
     },
     {
-      "title": "Will Bitcoin dip to $30,000 by December 31, 2026?",
-      "prob": "Yes 10%, No 90%",
-      "vol": "$159K",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-30000-by-december-31-2026-971-191-116-343-999-758-299-813-237",
-      "tag": "Crypto"
-    },
-    {
       "title": "Will Bitcoin reach $90,000 by December 31, 2026?",
       "prob": "Yes 1%, No 99%",
-      "vol": "$145K",
+      "vol": "$144K",
       "url": "https://polymarket.com/event/will-bitcoin-reach-90000-by-december-31-2026-113-862-581-343",
       "tag": "Crypto"
     },
     {
       "title": "Will Marine Le Pen win the 2027 French presidential election?",
       "prob": "Yes 38%, No 62%",
-      "vol": "$130K",
+      "vol": "$141K",
       "url": "https://polymarket.com/event/will-marine-le-pen-win-the-2027-french-presidential-election",
       "tag": "Politics"
+    },
+    {
+      "title": "Nonthaburi 3: Spencer Johnson vs Marat Sharipov",
+      "prob": "Spencer Johnson 0%, Marat Sharipov 100%",
+      "vol": "$134K",
+      "url": "https://polymarket.com/event/atp-johnso-sharipo-2026-12-07",
+      "tag": "IPO"
     }
   ],
   "wisdom_classics": [
