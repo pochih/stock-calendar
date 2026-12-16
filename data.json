@@ -4467,7 +4467,6 @@
       "gross_margin": "—",
       "fcf_ttm": "—",
       "sparkline_30d": [
-        99.85,
         97.15,
         92.5,
         97.45,
@@ -4496,11 +4495,12 @@
         91.1,
         86.15,
         87.05,
+        85.0,
         86.5
       ],
-      "change_30d_pct": -13.37,
-      "vol_5d_avg": 186587438,
-      "vol_30d_avg": 264333714,
+      "change_30d_pct": -10.96,
+      "vol_5d_avg": 207398839,
+      "vol_30d_avg": 257618048,
       "sparkline_90d": [
         106.9,
         108.05,
@@ -4562,6 +4562,7 @@
         91.1,
         86.15,
         87.05,
+        85.0,
         86.5
       ]
     },
@@ -4578,7 +4579,6 @@
       "gross_margin": "—",
       "fcf_ttm": "—",
       "sparkline_30d": [
-        53.05,
         51.55,
         49.91,
         51.75,
@@ -4607,11 +4607,12 @@
         46.84,
         45.0,
         44.52,
+        43.3,
         44.17
       ],
-      "change_30d_pct": -16.74,
-      "vol_5d_avg": 52821104,
-      "vol_30d_avg": 67188025,
+      "change_30d_pct": -14.32,
+      "vol_5d_avg": 60400830,
+      "vol_30d_avg": 66792142,
       "sparkline_90d": [
         53.9237,
         54.6517,
@@ -4673,6 +4674,7 @@
         46.84,
         45.0,
         44.52,
+        43.3,
         44.17
       ]
     },
@@ -4904,7 +4906,7 @@
       "type": "Index",
       "pe": "—",
       "fwd_pe": "—",
-      "price": "$5,051",
+      "price": "$5,040",
       "div": "0%",
       "note": "韓股大盤指數 (alpha 榜韓股 benchmark)",
       "sparkline_30d": [
@@ -4937,13 +4939,13 @@
         5351.0898,
         5064.3198,
         5131.2402,
-        5050.5898
+        5039.6899
       ],
-      "change_30d_pct": -11.14,
+      "change_30d_pct": -11.33,
       "gross_margin": "—",
       "fcf_ttm": "—",
-      "vol_5d_avg": 217985,
-      "vol_30d_avg": 231930,
+      "vol_5d_avg": 219644,
+      "vol_30d_avg": 232207,
       "sparkline_90d": [
         6717.9702,
         6715.4102,
@@ -5005,7 +5007,7 @@
         5351.0898,
         5064.3198,
         5131.2402,
-        5050.5898
+        5039.6899
       ]
     },
     {
@@ -5014,11 +5016,10 @@
       "type": "Index",
       "pe": "—",
       "fwd_pe": "—",
-      "price": "$25.40",
+      "price": "$24.25",
       "div": "0%",
       "note": "恐慌指數,>20 注意,>30 警戒",
       "sparkline_30d": [
-        20.83,
         16.61,
         28.18,
         25.64,
@@ -5047,13 +5048,13 @@
         20.73,
         26.23,
         23.25,
-        24.61
+        24.61,
+        24.25
       ],
-      "change_30d_pct": 18.15,
+      "change_30d_pct": 46.0,
       "gross_margin": "—",
       "fcf_ttm": "—",
       "sparkline_90d": [
-        17.2,
         17.71,
         15.44,
         14.81,
@@ -5117,7 +5118,8 @@
         20.73,
         26.23,
         23.25,
-        24.61
+        24.61,
+        24.25
       ]
     },
     {
@@ -5625,7 +5627,7 @@
       "vol_5d_avg": 15567471,
       "vol_30d_avg": 16065885,
       "sparkline_90d": [
-        672.2652,
+        672.2651,
         681.2512,
         664.7169,
         740.6838,
@@ -7634,7 +7636,7 @@
       "type": "Stock",
       "pe": "—",
       "fwd_pe": "~2",
-      "price": "₩174,600",
+      "price": "₩174,000",
       "div": "1072.0%",
       "gross_margin": "64.0%",
       "fcf_ttm": "$118200.4B",
@@ -7671,11 +7673,11 @@
         175900.0,
         175500.0,
         171700.0,
-        174600.0
+        174000.0
       ],
-      "change_30d_pct": -13.35,
-      "vol_5d_avg": 18198118,
-      "vol_30d_avg": 18100611,
+      "change_30d_pct": -13.65,
+      "vol_5d_avg": 18968461,
+      "vol_30d_avg": 18229002,
       "sparkline_90d": [
         249180.1719,
         248197.2188,
@@ -7738,7 +7740,7 @@
         175900.0,
         175500.0,
         171700.0,
-        174600.0
+        174000.0
       ]
     },
     {
@@ -7747,7 +7749,7 @@
       "type": "Stock",
       "pe": "—",
       "fwd_pe": "~2",
-      "price": "₩1,185,000",
+      "price": "₩1,176,000",
       "div": "196.0%",
       "gross_margin": "77.4%",
       "fcf_ttm": "—",
@@ -7784,11 +7786,11 @@
         1165000.0,
         1191000.0,
         1155000.0,
-        1185000.0
+        1176000.0
       ],
-      "change_30d_pct": -4.43,
-      "vol_5d_avg": 3040978,
-      "vol_30d_avg": 3846557,
+      "change_30d_pct": -5.16,
+      "vol_5d_avg": 3176096,
+      "vol_30d_avg": 3869077,
       "sparkline_90d": [
         1725590.625,
         1711856.5,
@@ -7851,7 +7853,7 @@
         1165000.0,
         1191000.0,
         1155000.0,
-        1185000.0
+        1176000.0
       ]
     },
     {
@@ -12224,7 +12226,7 @@
         268.5158,
         268.5956,
         287.3457,
-        301.4781,
+        301.4782,
         310.1351,
         306.7905,
         306.6707,
@@ -13816,8 +13818,8 @@
         185600.0
       ],
       "change_30d_pct": 6.24,
-      "vol_5d_avg": 271861,
-      "vol_30d_avg": 286282,
+      "vol_5d_avg": 275942,
+      "vol_30d_avg": 286962,
       "sparkline_90d": [
         188200.0,
         182200.0,
@@ -15636,30 +15638,9 @@
   ],
   "polymarket": [
     {
-      "title": "Nuggets vs. Trail Blazers",
-      "prob": "Nuggets 99%, Trail Blazers 1%",
-      "vol": "$2.8M",
-      "url": "https://polymarket.com/event/nba-den-por-2026-12-15",
-      "tag": "AI"
-    },
-    {
-      "title": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-      "prob": "Yes 22%, No 78%",
-      "vol": "$564K",
-      "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
-      "tag": "Fed"
-    },
-    {
-      "title": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-      "prob": "Yes 48%, No 52%",
-      "vol": "$374K",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
-      "tag": "Crypto"
-    },
-    {
       "title": "Will Anthropic announce a Millennium Prize solution by December 31, 2026?",
       "prob": "Yes 100%, No 0%",
-      "vol": "$362K",
+      "vol": "$435K",
       "url": "https://polymarket.com/event/will-anthropic-announce-a-millennium-prize-solution-by-december-31-2026",
       "tag": "AI"
     },
@@ -15673,71 +15654,92 @@
     {
       "title": "Will Jean-Luc Mélenchon win the 2027 French presidential election?",
       "prob": "Yes 10%, No 90%",
-      "vol": "$333K",
+      "vol": "$331K",
       "url": "https://polymarket.com/event/will-jean-luc-mlenchon-win-the-2027-french-presidential-election",
       "tag": "Politics"
     },
     {
+      "title": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+      "prob": "Yes 55%, No 45%",
+      "vol": "$318K",
+      "url": "https://polymarket.com/event/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
+      "tag": "Crypto"
+    },
+    {
       "title": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-      "prob": "Yes 78%, No 22%",
-      "vol": "$323K",
+      "prob": "Yes 76%, No 24%",
+      "vol": "$299K",
       "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
       "tag": "Fed"
     },
     {
-      "title": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
-      "prob": "Yes 0%, No 100%",
-      "vol": "$297K",
-      "url": "https://polymarket.com/event/will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
+      "title": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+      "prob": "Yes 22%, No 78%",
+      "vol": "$280K",
+      "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
       "tag": "Fed"
     },
     {
       "title": "Jensen Huang announced resignation or removal again by December 31, 2026?",
       "prob": "Yes 5%, No 95%",
-      "vol": "$292K",
+      "vol": "$260K",
       "url": "https://polymarket.com/event/jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
       "tag": "AI"
     },
     {
-      "title": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
-      "prob": "Yes 1%, No 99%",
-      "vol": "$273K",
-      "url": "https://polymarket.com/event/will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
-      "tag": "Fed"
-    },
-    {
-      "title": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
-      "prob": "Yes 1%, No 99%",
-      "vol": "$243K",
-      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507",
+      "title": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
+      "prob": "Yes 0%, No 100%",
+      "vol": "$247K",
+      "url": "https://polymarket.com/event/will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
       "tag": "Fed"
     },
     {
       "title": "Will 4 Jensen Huang affairs be reported by December 31?",
-      "prob": "Yes 30%, No 70%",
-      "vol": "$232K",
+      "prob": "Yes 32%, No 68%",
+      "vol": "$243K",
       "url": "https://polymarket.com/event/will-4-jensen-huang-affairs-be-reported-by-december-31",
       "tag": "AI"
     },
     {
-      "title": "Will Marine Le Pen win the 2027 French presidential election?",
-      "prob": "Yes 43%, No 57%",
-      "vol": "$226K",
-      "url": "https://polymarket.com/event/will-marine-le-pen-win-the-2027-french-presidential-election",
-      "tag": "Politics"
-    },
-    {
       "title": "Will Satoshi move any Bitcoin in 2026?",
       "prob": "Yes 1%, No 99%",
-      "vol": "$220K",
+      "vol": "$227K",
       "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
       "tag": "Crypto"
     },
     {
+      "title": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
+      "prob": "Yes 1%, No 99%",
+      "vol": "$225K",
+      "url": "https://polymarket.com/event/will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
+      "tag": "Fed"
+    },
+    {
       "title": "Will OpenAI have the best AI model at the end of December 2026?",
-      "prob": "Yes 50%, No 50%",
-      "vol": "$204K",
+      "prob": "Yes 68%, No 32%",
+      "vol": "$225K",
       "url": "https://polymarket.com/event/will-openai-have-the-best-ai-model-at-the-end-of-december-2026",
+      "tag": "AI"
+    },
+    {
+      "title": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
+      "prob": "Yes 1%, No 99%",
+      "vol": "$207K",
+      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507",
+      "tag": "Fed"
+    },
+    {
+      "title": "Will Marine Le Pen win the 2027 French presidential election?",
+      "prob": "Yes 43%, No 57%",
+      "vol": "$198K",
+      "url": "https://polymarket.com/event/will-marine-le-pen-win-the-2027-french-presidential-election",
+      "tag": "Politics"
+    },
+    {
+      "title": "Will Google have the best AI model at the end of December 2026?",
+      "prob": "Yes 13%, No 87%",
+      "vol": "$167K",
+      "url": "https://polymarket.com/event/will-google-have-the-best-ai-model-at-the-end-of-december-2026",
       "tag": "AI"
     }
   ],
